@@ -1,0 +1,44 @@
+{
+  "name": "vue-gantt-quick-start",
+  "private": true,
+  "description": "Minimal Vite + Vue 3 project that shows how to embed the @dhx/vue-gantt library in minutes.",
+  "author": "DHTMLX Team <support@dhtmlx.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/DHTMLX/vue-gantt-quick-start#readme",
+  "keywords": [
+    "vue",
+    "vue3",
+    "gantt",
+    "dhtmlx",
+    "project-management",
+    "vite",
+    "typescript"
+  ],
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@dhtmlx/trial-vue-gantt": "^9.1.4",
+    "vue": "^3.5.32"
+  },
+  "devDependencies": {
+    "@types/node": "^24.12.2",
+    "@vitejs/plugin-vue": "^6.0.6",
+    "@vue/tsconfig": "^0.9.1",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.10",
+    "vue-tsc": "^3.2.7"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DHTMLX/vue-gantt-quick-start.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DHTMLX/vue-gantt-quick-start/issues"
+  }
+}
